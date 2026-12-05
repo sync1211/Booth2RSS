@@ -22,8 +22,8 @@ rss = "2.1.2"
 scraper = "0.29.0"
 serde = { version="1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
-url = "2.5.8"
-actix-web = "4.18.1"
+url = "2.5.9"
+actix-web = "4.21.0"
 moka = { version = "0.12.16", features = [ "future" ] }
 simple_logger = "5.2.0"
 tokio =  { version="1.54.1", features = ["rt-multi-thread", "macros"] }
